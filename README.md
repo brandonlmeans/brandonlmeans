@@ -37,13 +37,13 @@ Which resort guests buy dining packages, stay longer and come back? I analyzed 2
 [GitHub repo](https://github.com/brandonlmeans/resort-guest-spending-analysis) · [Interactive dashboard](https://public.tableau.com/app/profile/brandon.means/viz/KeepingGuestsIn-HouseResortGuestSpendingAnalysis/KeepingGuestsIn-HouseWhatDrivesResortDiningPackagesandRepeatStays)
 
 ### 4. Restaurant P&L Benchmarking: What Separates Profitable Restaurants
-**Python · Excel (live-formula P&L model) · SEC EDGAR**
+**Python · Excel (live-formula P&L model) · Tableau · SEC EDGAR**
 What does a healthy restaurant P&L look like? I parsed 99 years of restaurant-level P&Ls from the 10-K filings of 9 public chains and built an Excel model of a 150-seat restaurant with scenarios, sensitivity tables and break-even.
 - The median chain keeps 17.8% of sales after food, labor, occupancy and other restaurant costs
 - Labor is what separates high and low margins (r = −0.78); food cost barely matters (r = 0.23)
 - Since 2019 wages rose 38% vs 34% for menu prices, yet most chains still lowered labor as a share of sales
 
-[GitHub repo](https://github.com/brandonlmeans/restaurant-pl-benchmarking) · [Excel model](https://github.com/brandonlmeans/restaurant-pl-benchmarking/blob/main/model/Restaurant_PL_Model.xlsx)
+[GitHub repo](https://github.com/brandonlmeans/restaurant-pl-benchmarking) · [Interactive dashboard](https://public.tableau.com/app/profile/brandon.means/viz/RestaurantPLBenchmarkingWhatSeparatesProfitableRestaurants/RestaurantPLBenchmarkingWhatSeparatesProfitableRestaurants9publicchainsSEC10-Kdata) · [Excel model](https://github.com/brandonlmeans/restaurant-pl-benchmarking/blob/main/model/Restaurant_PL_Model.xlsx)
 
 ---
 
